@@ -1,0 +1,8 @@
+{
+  "name": "Copy of helpdesk",
+  "description": "A high-performance, enterprise-grade Helpdesk and Ticketing system with SLA tracking, RBAC, and AI-powered ticket summaries.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
